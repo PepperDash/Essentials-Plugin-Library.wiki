@@ -31,15 +31,15 @@
 
 - All commit messages must follow [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
 - Acceptable prefixes  
-* feat - for new features
-* fix - for bug fixes
-* chore - for maintenance tasks
-* docs - for documentation changes
-* style - for code style/formatting changes
-* refactor - for code refactoring
-* perf - for performance improvements
-* test - for adding or modifying tests
-* build - for build system changes
-* ci - for CI configuration changes
-* revert - for reverting changes
-* wip - for work in progress
+ * feat/feature - for new features
+ * fix - for bug fixes
+ * chore - for maintenance tasks
+ * docs - for documentation changes
+ * style - for code style/formatting changes
+ * refactor - for code refactoring
+ * perf - for performance improvements
+ * test - for adding or modifying tests
+ * build - for build system changes
+ * ci - for CI configuration changes
+ * revert - for reverting changes
+ * wip - for work in progress
